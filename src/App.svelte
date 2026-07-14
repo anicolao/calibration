@@ -60,12 +60,12 @@
 
   <section class="controls glass-panel">
     <div class="control">
-      <div class="control-head"><label for="x">Horizontal scale</label><output>{xPpi.toFixed(2)} px/in</output></div>
+      <div class="control-head"><label for="x">Horizontal scale</label><div class="number-field"><input aria-label="Horizontal pixels per inch" type="number" min="50" max="200" step="0.01" bind:value={xPpi} /><span>px/in</span></div></div>
       <input id="x" type="range" min="50" max="200" step="0.01" bind:value={xPpi} />
       <div class="fine"><button on:click={() => xPpi -= .1}>−</button><span>{(xPpi / 25.4).toFixed(4)} px/mm</span><button on:click={() => xPpi += .1}>+</button></div>
     </div>
     <div class="control">
-      <div class="control-head"><label for="y">Vertical scale</label><output>{yPpi.toFixed(2)} px/in</output></div>
+      <div class="control-head"><label for="y">Vertical scale</label><div class="number-field"><input aria-label="Vertical pixels per inch" type="number" min="50" max="200" step="0.01" bind:value={yPpi} /><span>px/in</span></div></div>
       <input id="y" type="range" min="50" max="200" step="0.01" bind:value={yPpi} />
       <div class="fine"><button on:click={() => yPpi -= .1}>−</button><span>{(yPpi / 25.4).toFixed(4)} px/mm</span><button on:click={() => yPpi += .1}>+</button></div>
     </div>
